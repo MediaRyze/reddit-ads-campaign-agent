@@ -1,7 +1,7 @@
 {
   "name": "reddit-ads-campaign-agent",
   "displayName": "Reddit Ads Agent - Ryze",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Reddit Ads audit and analysis based on your own campaign data. Checks tracking, targeting, placements and ads, and lists what to fix first with the spend affected. Suggests subreddits, interests and keywords, drafts ad texts in plain language, sorts comments with reply drafts and plans an A/B test with budget and days. Reads Reddit Ads data through an MCP connector that you choose, or from Reddit Ads reports that you export. Changes to the account and public replies need your approval.",
   "author": {
     "name": "MediaRyze",

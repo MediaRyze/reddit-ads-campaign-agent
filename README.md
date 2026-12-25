@@ -15,6 +15,10 @@ Reddit did not build this plugin and does not sponsor or endorse it.
    - **With live data:** for the audit, the placements and the comments, open the settings of your AI app and add an MCP connector that can read Reddit Ads.
 3. Ask a question from the list below. The skill tells you if it needs anything else.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Do a full audit of my Reddit campaigns and give me a fix list."
